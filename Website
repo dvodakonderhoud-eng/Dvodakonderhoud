@@ -1,0 +1,13 @@
+DVO-Dakonderhoud Website
+
+Inhoud:
+- index.html: Homepagina
+- offerte.html: Offerteformulier
+- style.css: CSS styling
+- logo.png: Bedrijfslogo
+- images/: Afbeeldingen voor de website
+
+Upload instructies:
+1. Zip de hele map 'DVO-Dakonderhoud'.
+2. Upload naar GitHub Pages, Netlify of Vercel.
+3. Open de gegenereerde URL in je browser.
